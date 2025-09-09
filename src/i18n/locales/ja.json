@@ -1,0 +1,140 @@
+{
+  "common": {
+    "loading": "読み込み中...",
+    "error": "エラー",
+    "success": "成功",
+    "cancel": "キャンセル",
+    "confirm": "確認",
+    "close": "閉じる",
+    "copy": "コピー",
+    "disconnect": "切断",
+    "connect": "接続",
+    "generate": "生成",
+    "save": "保存",
+    "reset": "リセット",
+    "max": "MAX",
+    "send": "送信",
+    "qrScan": "QRスキャン",
+    "back": "戻る",
+    "refresh": "更新",
+    "refreshing": "更新中..."
+  },
+  "navigation": {
+    "home": "ホーム",
+    "send": "送信", 
+    "tools": "ツール"
+  },
+  "wallet": {
+    "title": "XECウォレット",
+    "connecting": "Chronik経由でeCashブロックチェーンインフラに接続中。",
+    "connectingInfo": "初回読み込み時は数分かかる場合があります。",
+    "errorLoading": "ウォレットライブラリの読み込みエラー",
+    "checkFile": "publicフォルダにminimal-xec-wallet.min.jsが存在することを確認してください。",
+    "loadingLibrary": "eCashウォレットライブラリを読み込み中...",
+    "disconnectConfirm": "ウォレットを切断してもよろしいですか？",
+    "resetConfirm": "ウォレットをリセットしますか？すべてのデータが削除されます。",
+    "address": "アドレス",
+    "balance": "残高",
+    "clickQrToCopy": "QRをクリックしてアドレスをコピー",
+    "addressCopied": "アドレスがクリップボードにコピーされました！",
+    "copyFailed": "アドレスのコピーに失敗しました。"
+  },
+  "fees": {
+    "available": "手数料として利用可能",
+    "availableXec": "手数料として{{balance}} XEC利用可能",
+    "insufficient": "取引手数料用のXECが不足",
+    "insufficientDetailed": "取引手数料用のXECが不足しています。トークン取引には少なくとも{{required}} XECが必要ですが、合計{{total}} XECしかありません。このアドレスにもっとXECを送信してください。",
+    "lowSpendable": "使用可能XECが少量（{{spendable}} XEC）ですが、トークンUTXOに{{tokenDust}} XECが利用可能です。取引を試行中...",
+    "transactionFailed": "手数料用のXEC不足により取引が失敗しました。使用可能XECは{{spendable}}です{{tokenDustInfo}}。このアドレスに純粋なXECを送信するか、UTXOを統合してください。",
+    "withTokenDust": "（トークンUTXOにロック済み{{tokenDust}} XECを追加）"
+  },
+  "tools": {
+    "title": "ツール",
+    "walletInfo": "ウォレット情報",
+    "xecBalance": "XEC残高",
+    "mnemonic": "ニーモニック",
+    "xecAddress": "XECアドレス", 
+    "privateKey": "秘密鍵（WIF）",
+    "hdPath": "HDパス",
+    "mnemonicCopied": "ニーモニックがコピーされました！",
+    "addressCopied": "XECアドレスがコピーされました！",
+    "privateKeyCopied": "秘密鍵がコピーされました！",
+    "hdPathCopied": "HDパスがコピーされました！",
+    "copyFailed": "コピーに失敗しました"
+  },
+  "xec": {
+    "title": "XEC送信",
+    "send": "すべてのXECを送信",
+    "recipient": "受信者アドレス",
+    "recipientPlaceholder": "受信者アドレス（ecash:...）",
+    "amount": "金額",
+    "amountPlaceholder": "送信する金額",
+    "available": "利用可能",
+    "validation": {
+      "invalidAddress": "無効なeCashアドレス形式",
+      "addressRequired": "受信者アドレスは空にできません。",
+      "invalidAmount": "無効な金額です。有効な数値を入力してください。",
+      "amountRequired": "金額は空にできません。",
+      "amountPositive": "金額はゼロより大きい必要があります。",
+      "insufficientBalance": "XEC残高が不足しています。{{balance}} XECがありますが、{{amount}} XECを送信しようとしています。",
+      "dustPrevention": "この金額は送信できません。ダストUTXOを防ぐため、ウォレットは最低6 XECを保持する必要があります。",
+      "dustPreventionTokens": "トークンを送信できません。ウォレットは手数料とダスト防止のため少なくとも{{required}} XECが必要です（現在{{available}} XEC）。",
+      "sendableBalance": "送信可能（6 XEC最小値を除く）"
+    },
+    "errors": {
+      "invalidAmountFormat": "取引失敗：無効な金額形式です。金額を確認して再試行してください。",
+      "insufficientFees": "取引手数料を含む残高が不足しています。"
+    },
+    "sending": "送信中...",
+    "waitCountdown": "{{countdown}}秒待機",
+    "sendSuccess": "{{amount}} XECを送信しました！TXID: {{txid}}...",
+    "transactionCooldown": "再送信まで{{countdown}}秒待機してください。"
+  },
+  "errors": {
+    "browserCompatibility": "ブラウザ互換性の問題により取引が失敗しました。ページを更新して再試行してください。",
+    "signingFailed": "取引の署名に失敗しました。ブラウザ互換性の問題の可能性があります。更新して再試行してください。",
+    "mempoolConflict": "メンプールの競合により取引が失敗しました。しばらく待ってから再試行してください。",
+    "generic": "エラーが発生しました。再試行してください。"
+  },
+  "sweep": {
+    "title": "紙ウォレットスイープ",
+    "description": "紙ウォレットまたは秘密鍵からすべてのXECを現在のウォレットにインポートします。",
+    "privateKeyLabel": "秘密鍵（WIF）",
+    "privateKeyPlaceholder": "WIF秘密鍵を入力（L/K/5/c/9...）",
+    "scanQR": "QRスキャン",
+    "scanModalTitle": "秘密鍵QRコードをスキャン",
+    "checkBalance": "残高確認",
+    "checking": "確認中...",
+    "sweeping": "スイープ中...",
+    "confirmSweep": "スイープ確認",
+    "cancel": "キャンセル",
+    "fromAddress": "送信元アドレス:",
+    "toAddress": "送信先アドレス:",
+    "amount": "金額:",
+    "warning": "⚠️ 警告：この操作により、紙ウォレットのすべての資金が現在のウォレットに移動されます。この操作は取り消すことができません。",
+    "confirmTitle": "スイープ操作の確認",
+    "validWIF": "✓ 有効なWIF形式",
+    "errors": {
+      "walletNotConnected": "ウォレットが接続されていません。",
+      "invalidWIF": "無効な秘密鍵形式です。WIF形式である必要があります（L/K/5/c/9）",
+      "couldNotExtractQR": "QRコードから秘密鍵を抽出できませんでした。",
+      "errorProcessingQR": "QRコードデータの処理中にエラーが発生しました。",
+      "checkingBalance": "紙ウォレットの残高を確認中...",
+      "invalidPrivateKey": "無効な秘密鍵 - アドレスを導出できませんでした",
+      "zeroBalance": "紙ウォレットの残高がゼロです",
+      "sameAddress": "同じアドレスにスイープすることはできません",
+      "checkFailed": "紙ウォレットの残高確認に失敗しました",
+      "invalidFormat": "無効な秘密鍵形式",
+      "networkError": "ネットワークエラー。接続を確認してください。",
+      "sweepFailed": "ウォレットのスイープに失敗しました："
+    },
+    "success": {
+      "keyScanned": "秘密鍵のスキャンが成功しました！",
+      "balanceFound": "紙ウォレットに{{balance}} XECが見つかりました",
+      "sweepComplete": "{{balance}} XECのスイープが成功しました！TXID: {{txid}}..."
+    },
+    "info": {
+      "sweepingFunds": "資金をスイープ中..."
+    }
+  }
+}
